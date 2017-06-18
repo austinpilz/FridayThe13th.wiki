@@ -42,7 +42,19 @@ Counselors have a variety of statistics that impact their gameplay performance:
 * Repairs - Coming soon.
 
 # Jason
+
+## Jason's Abilities
+* Stalk - When activated, this ability vanishes Jason from view and lowers his walking speed slightly, allowing him to discretely stalk his victims
+* Sense - When activated, this ability highlights all of the players and allows Jason to see them through all terrain and buildings for a limited amount of time. Counselors will only be visible they have a heightened fear level. 
+* Warp - When activated, this ability allows Jason to fly for a short amount of time to pursue counselors. The sense ability can be applied before warp in order for Jason to be able to see counselors as he's warping. 
+
 * Sword and Bow (aka knives)
+
+## Jason's Weapons
+At the beginning of every game, Jason is awarded two weapons to assist him in his revenge of the counselors. Jason is unable to drop these weapons as they can only be used by him.
+
+* Jason's Axe - This weapon is the most powerful and unbreakable axe in the game, allowing Jason to kill counselors within a few hits.
+* Knives - Comprised of Jason's enchanted bow and arrows, Jason can throw "knives" as counselors. 
 
 # Displays
 * Countdown Timer
