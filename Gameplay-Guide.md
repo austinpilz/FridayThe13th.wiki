@@ -48,7 +48,6 @@ Counselors have a variety of statistics that impact their gameplay performance:
 * Sense - When activated, this ability highlights all of the players and allows Jason to see them through all terrain and buildings for a limited amount of time. Counselors will only be visible they have a heightened fear level. 
 * Warp - When activated, this ability allows Jason to fly for a short amount of time to pursue counselors. The sense ability can be applied before warp in order for Jason to be able to see counselors as he's warping. 
 
-* Sword and Bow (aka knives)
 
 ## Jason's Weapons
 At the beginning of every game, Jason is awarded two weapons to assist him in his revenge of the counselors. Jason is unable to drop these weapons as they can only be used by him.
