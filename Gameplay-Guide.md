@@ -56,8 +56,8 @@ At the beginning of every game, Jason is awarded two weapons to assist him in hi
 
 # Displays
 * Countdown Timer
-* Game-wide player list
-* Action bar hints
+* Game-wide player list (need to work on this - maybe only update if someone dies? it flashes)
+* Action bar hints (need to do)
 
 # Game Protections
 ### Server Resources
