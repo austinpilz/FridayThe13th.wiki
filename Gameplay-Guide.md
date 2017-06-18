@@ -1,9 +1,9 @@
 # Arena
 ## Important Locations
-* Arena Boundary - Selecting the highest and lowest point of an arena to form a cuboid selection of the entire area encompassing the playable arena, the boundary serves as an important reference point for the game. The boundary is used to ensure game fairness in game protections and assists in keeping players within the arena, allowing them to escape only via escape locations.
-* Waiting Location - The location where players will be sent while waiting for the match to begin.
-* Return Location - The location where players will be sent whenever they leave the waiting lobby and/or when they leave the game. This location can be anywhere, but it's recommended that it is obviously not within the arena map.
-* Jason Starting Location - Separate from regular spawn points, Jason has his own dedicated spawn point which he will appear at the beginning of every game. It's recommended that his spawn location is in his own arena far away from the counselor spawn points to allow them a small amount of time to discover their surroundings. 
+* **Arena Boundary** - Selecting the highest and lowest point of an arena to form a cuboid selection of the entire area encompassing the playable arena, the boundary serves as an important reference point for the game. The boundary is used to ensure game fairness in game protections and assists in keeping players within the arena, allowing them to escape only via escape locations.
+* **Waiting Location** - The location where players will be sent while waiting for the match to begin.
+* **Return Location** - The location where players will be sent whenever they leave the waiting lobby and/or when they leave the game. This location can be anywhere, but it's recommended that it is obviously not within the arena map.
+* **Jason Starting Location** - Separate from regular spawn points, Jason has his own dedicated spawn point which he will appear at the beginning of every game. It's recommended that his spawn location is in his own arena far away from the counselor spawn points to allow them a small amount of time to discover their surroundings. 
 
 ## Spawn Points
 Spawn points are locations at which counselors have a random chance of appearing at the beginning of the game. The number of spawn points dictates the number of players able to play within an arena as there is only one counselor allowed per spawn location. You can add additional spawn points to an arena at any time. 
@@ -16,26 +16,25 @@ There are two distinct types of chests that can (and should) be added to a Frida
 
 ### Weapon Chests
 Weapon chests contain a variety of weapons generated 
-* Blade - Taking the form of a diamond sword, 
-* Heavy Axe - Taking the form of an iron axe, this weapon packs a serious punch against whomever comes up against it.
-* Light Axe - Taking the form of a wooden axe, this weapon packs a moderate punch against whomever comes up against it.
-* Gun - Taking the form of a one-time-use bow & arrow, counselors can use this to shoot Jason.
-* Knives - Taking the form of arrows, Jason can use these in combination with his bow in order to "throw knives." These are the only items that Jason can pickup from a weapon chest, the rest are reserved for counselors only. 
-* Brittle Branch - Taking the form of a stick, these are guaranteed to at least be in every weapon chest and provide little offensive damage.
+* **Blade** - Taking the form of a diamond sword, 
+* **Heavy Axe** - Taking the form of an iron axe, this weapon packs a serious punch against whomever comes up against it.
+* **Light Axe** - Taking the form of a wooden axe, this weapon packs a moderate punch against whomever comes up against it.
+* **Gun** - Taking the form of a one-time-use bow & arrow, counselors can use this to shoot Jason.
+* **Knives** - Taking the form of arrows, Jason can use these in combination with his bow in order to "throw knives." These are the only items that Jason can pickup from a weapon chest, the rest are reserved for counselors only. 
+* **Brittle Branch** - Taking the form of a stick, these are guaranteed to at least be in every weapon chest and provide little offensive damage.
 
 ### Item Chests
-* Antiseptic Spray - Taking the form of a healing potion, the antiseptic spray will regenerate the health of it's user.
-* Repair Wire - Taking the form of redstone, repair wire can be used by counselors to repair broken electronics that will aid in their escape.
-* Slow Potion - Taking the form of a splash potion of slowness, counselors can choose to either slow down Jason, or sacrifice another counselor in hopes of escape.
+* **Antiseptic Spray** - Taking the form of a healing potion, the antiseptic spray will regenerate the health of it's user.
+* **Repair Wire** - Taking the form of redstone, repair wire can be used by counselors to repair broken electronics that will aid in their escape.
+* **Slow Potion** - Taking the form of a splash potion of slowness, counselors can choose to either slow down Jason, or sacrifice another counselor in hopes of escape.
 
 
 # Counselors
 ### Statistics
 Counselors have a variety of statistics that impact their gameplay performance:
 
-* Stamina - Counselors have a stamina level that is always displayed at the top of their screen. Stamina levels are affected by the speed at which they move, where sneaking takes 1/2 of the stamina depletion rate and sprinting takes 2x the depletion rate. Standing still will regenerate a counselor's stamina level. If a counselor's stamina level reaches empty, their walk speed is reduced and visual impairment is added until the stamina level improves slightly. 
-
-* Fear - Counselors have a fear level which is dictated by the amount of time they've spent in well lit and dark areas, as well as other factors. If the fear level reaches a critical level, visual impairment is applied and stamina will be effected. A counselor's fear level will increase exponentially when Jason is in pursuit of them.
+* **Stamina** - Counselors have a stamina level that is always displayed at the top of their screen. Stamina levels are affected by the speed at which they move, where sneaking takes 1/2 of the stamina depletion rate and sprinting takes 2x the depletion rate. Standing still will regenerate a counselor's stamina level. If a counselor's stamina level reaches empty, their walk speed is reduced and visual impairment is added until the stamina level improves slightly. 
+* **Fear** - Counselors have a fear level which is dictated by the amount of time they've spent in well lit and dark areas, as well as other factors. If the fear level reaches a critical level, visual impairment is applied and stamina will be effected. A counselor's fear level will increase exponentially when Jason is in pursuit of them.
 
 ### Abilities
 
@@ -44,16 +43,16 @@ Counselors have a variety of statistics that impact their gameplay performance:
 # Jason
 
 ## Jason's Abilities
-* Stalk - When activated, this ability vanishes Jason from view and lowers his walking speed slightly, allowing him to discretely stalk his victims
-* Sense - When activated, this ability highlights all of the players and allows Jason to see them through all terrain and buildings for a limited amount of time. Counselors will only be visible they have a heightened fear level. 
-* Warp - When activated, this ability allows Jason to fly for a short amount of time to pursue counselors. The sense ability can be applied before warp in order for Jason to be able to see counselors as he's warping. 
+* **Stalk** - When activated, this ability vanishes Jason from view and lowers his walking speed slightly, allowing him to discretely stalk his victims
+* **Sense** - When activated, this ability highlights all of the players and allows Jason to see them through all terrain and buildings for a limited amount of time. Counselors will only be visible they have a heightened fear level. 
+* **Warp** - When activated, this ability allows Jason to fly for a short amount of time to pursue counselors. The sense ability can be applied before warp in order for Jason to be able to see counselors as he's warping. 
 
 
 ## Jason's Weapons
 At the beginning of every game, Jason is awarded two weapons to assist him in his revenge of the counselors. Jason is unable to drop these weapons as they can only be used by him.
 
-* Jason's Axe - This weapon is the most powerful and unbreakable axe in the game, allowing Jason to kill counselors within a few hits.
-* Knives - Comprised of Jason's enchanted bow and arrows, Jason can throw "knives" as counselors. 
+* **Jason's Axe** - This weapon is the most powerful and unbreakable axe in the game, allowing Jason to kill counselors within a few hits.
+* **Knives** - Comprised of Jason's enchanted bow and arrows, Jason can throw "knives" as counselors. 
 
 # Displays
 * Countdown Timer
@@ -67,7 +66,7 @@ Friday the 13th is a fairly involved game, yet does have a noticeable impact on 
 ### Players
 Friday the 13th ensures fair gameplay by employing the following player protections during every game:
 
-* Teleport - Players cannot teleport or be teleported during gameplay.
-* Commands - Players can only execute Friday the 13th commands during gameplay.
-* Hunger - Players will not lose health during gameplay and will not have to worry about satiation. 
+* **Teleport** - Players cannot teleport or be teleported during gameplay.
+* **Commands** - Players can only execute Friday the 13th commands during gameplay.
+* **Hunger** - Players will not lose health during gameplay and will not have to worry about satiation. 
 
