@@ -8,13 +8,14 @@
 
 ## Chests
 * Weapon Chests
-* Item Chests
+* Item Chests (Heal Potion, Slow Potion, Redstone [for repairs], 
 
 # Counselors
 * Statistics (stamina, fear, ?)
 * Abilities (?)
 
 # Jason
+* Sword and Bow (aka knives)
 
 # Displays
 * Countdown Timer
