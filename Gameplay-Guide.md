@@ -66,9 +66,10 @@ At the beginning of every game, Jason is awarded two weapons to assist him in hi
 ***
 
 # Displays
-* Countdown Timer
-* Game-wide player list (need to work on this - maybe only update if someone dies? it flashes)
-* Action bar hints (need to do)
+* Countdown Timer - The game time countdown is displayed in the Action Bar at every whole minute, and then specific seconds before the game ends.
+* Counselor Statistics - Counselors have their fear and stamina levels displayed at the top of their screens via Boss Bars.
+* Jason Abilities - Jason's ability levels are displayed at the top of his screen via Boss Bars. When an ability becomes available for the first time, it will let him know in the Action Bar.
+* Hints - Throughout the game, various messages will appear in the Action Bar for players as a way to introduce them to game mechanics and give them helpful hints.
 
 # Game Protections
 ### Server Resources
