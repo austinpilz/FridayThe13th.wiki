@@ -45,7 +45,10 @@ Counselors have a variety of statistics that impact their gameplay performance:
 * **Fear** - Counselors have a fear level which is dictated by the amount of time they've spent in well lit and dark areas, as well as other factors. If the fear level reaches a critical level, visual impairment is applied and stamina will be effected. A counselor's fear level will increase exponentially when Jason is in pursuit of them.
 
 ### Counselor Abilities
-* Repairs - Counselors can repair broken items such as levers in order to restore power and electricity. Repairing items takes a small amount of time, and when completed launches a firework into the air above their current location.
+* **Repairs** - Counselors can repair broken items such as levers in order to restore power and electricity. Repairing items takes a small amount of time, and when completed launches a firework into the air above their current location.
+
+### Spectate Mode
+Once a counselor dies, they will enter spectate mode if there are other counselors still alive. Spectate mode vanishes a player and grants them flight access. They're unable to interact with objects or harm other players, and remain in spectate mode until they leave the game or the game ends.
 
 ***
 
