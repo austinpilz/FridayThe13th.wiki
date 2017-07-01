@@ -7,7 +7,7 @@ Paying homage to the original Friday the 13th movies and the 2017 video game, th
 * [GitHub]()
 
 ## Issues / Support
-If you encounter any issues with ServerSync, please open an issue on [GitHub Issues](https://github.com/austinpilz/FridayThe13th/issues).
+If you encounter any issues with Friday the 13th, please open an issue on [GitHub Issues](https://github.com/austinpilz/FridayThe13th/issues).
 
 ## License
 Copyright (C) 2017 Austin Pilz
