@@ -16,7 +16,7 @@ All interactions with special items listed below are reset to their original sta
 
 * **Switches** - Redstone levers act as switches in Friday the 13th. Jason has the ability to break switches in an effort to turn off lights, increasing the fear level of counselors. Counselors can repair broken switches by locating "repair wire" in chests and dedicating a little bit of time for repairs.
 * **Doors** - With the goal of survival in mind, counselors can open and close doors as needed. Jason has the ability to use his axe to break down doors.
-* **Windows** - Counselors can "use" windows to jump through them in order to aid a faster escape. Normal window use takes a moment and teleports the player to the other side of the glass. If a counselor is running and attempts to "use" the window, they will be immediately teleported, the window will be broken and damage will be applied. Additionally, Jason can break windows with his axe. Counselors will incur damage for using broken windows.
+* **Windows [COMING SOON]** - Counselors can "use" windows to jump through them in order to aid a faster escape. Normal window use takes a moment and teleports the player to the other side of the glass. If a counselor is running and attempts to "use" the window, they will be immediately teleported, the window will be broken and damage will be applied. Additionally, Jason can break windows with his axe. Counselors will incur damage for using broken windows.
 
 ## Chests
 There are two distinct types of chests that can (and should) be added to a Friday the 13th map. Chests are regenerated automatically at the beginning of every game and have varying chances of items appearing in them.
