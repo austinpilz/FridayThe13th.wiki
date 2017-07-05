@@ -4,6 +4,8 @@ Paying homage to the original Friday the 13th movies and the 2017 video game, th
 ## Helpful Links
 * [Friday the 13th Spigot Page](https://www.spigotmc.org/resources/friday-the-13th.43321)
 * [Example Arena Map]()
+* [Gameplay Guide](https://github.com/austinpilz/FridayThe13th/wiki/Gameplay-Guide)
+* [Setup Guide](https://github.com/austinpilz/FridayThe13th/wiki/Setup-Guide)
 
 ## Issues / Support
 If you encounter any issues with Friday the 13th, please open an issue on [GitHub Issues](https://github.com/austinpilz/FridayThe13th/issues).
