@@ -3,9 +3,7 @@
 * Windows - Counselors will be able to jump through windows to escape Jason. Jason will be able to break the windows, which will damage players if they attempt to jump through them.
 
 ### Arenas
-* Ability to delete arenas.
 * Live join signs.
-* Force end games.
 * Kick players from game.
 
 ### Counselors
@@ -15,3 +13,7 @@
 * Stunned - Jason is temporarily stunned if he's hit by a player weapon.
 * Play music when Jason is close to a counselor.
 * Jason can grab counselors.
+
+##Completed
+* Ability to delete arenas.
+* Force end games.
