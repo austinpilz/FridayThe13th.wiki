@@ -2,9 +2,8 @@
 Paying homage to the original Friday the 13th movies and the 2017 video game, this Minecraft version of Friday the 13th will hit you with horror nostalgia.
 
 ## Helpful Links
-* [Friday the 13th Spigot Page]()
+* [Friday the 13th Spigot Page](https://www.spigotmc.org/resources/friday-the-13th.43321)
 * [Example Arena Map]()
-* [GitHub]()
 
 ## Issues / Support
 If you encounter any issues with Friday the 13th, please open an issue on [GitHub Issues](https://github.com/austinpilz/FridayThe13th/issues).
