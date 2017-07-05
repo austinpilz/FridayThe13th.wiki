@@ -6,6 +6,7 @@
 * Ability to delete arenas.
 * Live join signs.
 * Force end games.
+* Kick players from game.
 
 ### Counselors
 * Escape - Counselors can craft specific items to aid in their escape from the arena.
