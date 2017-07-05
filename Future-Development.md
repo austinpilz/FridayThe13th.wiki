@@ -14,6 +14,6 @@
 * Play music when Jason is close to a counselor.
 * Jason can grab counselors.
 
-##Completed
+## Completed
 * Ability to delete arenas.
 * Force end games.
