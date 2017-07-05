@@ -1,6 +1,8 @@
 # Friday the 13th
 Paying homage to the original Friday the 13th movies and the 2017 video game, this Minecraft version of Friday the 13th will hit you with horror nostalgia.
 
+You can give the plugin a test drive on the test server **play.pilzbros.com**
+
 ## Helpful Links
 * [Friday the 13th Spigot Page](https://www.spigotmc.org/resources/friday-the-13th.43321)
 * [Example Arena Map]()
