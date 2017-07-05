@@ -5,6 +5,7 @@ You can give the plugin a test drive on the test server **play.pilzbros.com**
 
 ## Helpful Links
 * [Friday the 13th Spigot Page](https://www.spigotmc.org/resources/friday-the-13th.43321)
+* [YouTube Trailer](https://youtu.be/qghazB3Nijk)
 * [Gameplay Guide](https://github.com/austinpilz/FridayThe13th/wiki/Gameplay-Guide)
 * [Setup Guide](https://github.com/austinpilz/FridayThe13th/wiki/Setup-Guide)
 
