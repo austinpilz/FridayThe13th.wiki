@@ -28,6 +28,11 @@ To add a chest, place a chest and then execute the command `/f13 add [arenaName]
 
 Once you've completed adding spawn points and chests, your arena is ready for gameplay!
 
+#Join Signs
+Join signs allow players to click the sign to join the specified arena, and update automatically with game time and other statistics.
+
+To add a join sign for an existing arena, make the first line of a sign `[F13]` and put the arena name on the second line. That's it!
+
 # Plugin Configuration
 Optionally, you can modify gameplay time values in the global.yml file in the FridayThe13th folder of your `/plugins` folder. Please note that all times are in seconds.
 
