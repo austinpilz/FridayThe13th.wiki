@@ -30,3 +30,5 @@ Once you've completed adding spawn points and chests, your arena is ready for ga
 
 # Plugin Configuration
 Optionally, you can modify gameplay time values in the global.yml file in the FridayThe13th folder of your `/plugins` folder. Please note that all times are in seconds.
+
+Friday the 13th supports multiple languages, see the [Multiple Languages Page](https://github.com/austinpilz/FridayThe13th/wiki/Multiple-Languages)
