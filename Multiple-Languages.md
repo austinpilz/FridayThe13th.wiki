@@ -1,7 +1,7 @@
 ## Language API
 Friday the 13th supports the use of [Language API](http://dev.bukkit.org/bukkit-plugins/languageapi/) to allow server owners to translate Friday the 13th into any language. Use of LanguageAPI is completely optional. There is nothing you need to configure if you'd like to use the default English translation of Friday the 13th.
 
-If you'd like to support multiple languages, visit the [Language API Bukkit Page](http://dev.bukkit.org/bukkit-plugins/languageapi/) for information on how to change your server/player languages and how to translate the default messages file.
+If you'd like to support multiple languages, visit the [Language API Bukkit Page](http://dev.bukkit.org/bukkit-plugins/languageapi/) for information on how to change your server/player languages and how to translate the default messages file. Inside of the `/Plugins/FridayThe13th` folder, you'll find a `Languages` folder that will allow you to house the translations of Friday the 13th messages.
 
 **NOTE:** LanguageAPI does not translate the plugin messages for you, you must translate them yourself and update them in the language configuration file.
 
