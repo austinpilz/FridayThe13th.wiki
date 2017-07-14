@@ -8,8 +8,10 @@
 ## Spawn Points
 Spawn points are locations at which counselors have a random chance of appearing at the beginning of the game. The number of spawn points dictates the number of players able to play within an arena as there is only one counselor allowed per spawn location. You can add additional spawn points to an arena at any time. 
 
-## Escape Points
-Coming Soon.
+## Phones
+Taking the form of tripwire hooks, phones allow counselors to bring back a dead counselor as Tommy Jarvis. Tommy experiences no fear, has higher stamina and is equipped with a special weapon. Tommy's mission to the help the other players survive.
+
+Add as many phones to the arena as you'd like, one random phone is selected at the beginning over every game to be the active phone, while the others will not function. 
 
 ## Interactions
 All interactions with special items listed below are reset to their original state after each game.
@@ -46,9 +48,12 @@ Counselors have a variety of statistics that impact their gameplay performance:
 
 ### Counselor Abilities
 * **Repairs** - Counselors can repair broken items such as levers in order to restore power and electricity. Repairing items takes a small amount of time, and when completed launches a firework into the air above their current location.
+* **Phones** - Counselors can use phones to call Tommy Jarvis to the scene. A dead counselor will be revived and will return the game. See the "Phones" section for more information.
 
 ### Spectate Mode
 Once a counselor dies, they will enter spectate mode if there are other counselors still alive. Spectate mode vanishes a player and grants them flight access. They're unable to interact with objects or harm other players, and remain in spectate mode until they leave the game or the game ends.
+
+When players enter spectate mode, they're given an emerald that allows them to teleport to living counselors at their will.
 
 ***
 
