@@ -28,6 +28,11 @@ To add a chest, place a chest and then execute the command `/f13 add [arenaName]
 
 Once you've completed adding spawn points and chests, your arena is ready for gameplay!
 
+# Phones
+Phones are tripwire hooks that allow counselors to bring a dead player back to life. Add as many phones as you'd like, there's only 1 active phone per game and it's selected randomly at the beginning of the game.
+
+To add a phone for an existing arena, place the tripwire hook and then execute `/f13 add [arenaName] phone`, then place the tripwire hook in your crosshairs and execute `/f13 here`
+
 # Join Signs
 Join signs allow players to click the sign to join the specified arena, and update automatically with game time and other statistics.
 
