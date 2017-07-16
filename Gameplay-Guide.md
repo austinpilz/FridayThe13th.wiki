@@ -13,6 +13,11 @@ Taking the form of tripwire hooks, phones allow counselors to bring back a dead 
 
 Add as many phones to the arena as you'd like, one random phone is selected at the beginning over every game to be the active phone, while the others will not function. 
 
+## Windows
+Counselors can "jump" through windows that are glass panes, giving them another way to formulate an escape. To window jump as a counselor, approach a glass pane and click it. You'll need to stand still for 2 seconds, after which you'll be teleported through to the other side. If you're sprinting and jump through a window, you'll be teleported immediately, but will break the window. Breaking a window as a counselor involves receiving damage.
+
+Jason can break windows using his axe to prevent counselors from jumping through them. Just break the glass pane once.
+
 ## Interactions
 All interactions with special items listed below are reset to their original state after each game.
 
@@ -49,6 +54,7 @@ Counselors have a variety of statistics that impact their gameplay performance:
 ### Counselor Abilities
 * **Repairs** - Counselors can repair broken items such as levers in order to restore power and electricity. Repairing items takes a small amount of time, and when completed launches a firework into the air above their current location.
 * **Phones** - Counselors can use phones to call Tommy Jarvis to the scene. A dead counselor will be revived and will return the game. See the "Phones" section for more information.
+* **Window Jump** - Counselors can jump through glass window panes to escape Jason.
 
 ### Spectate Mode
 Once a counselor dies, they will enter spectate mode if there are other counselors still alive. Spectate mode vanishes a player and grants them flight access. They're unable to interact with objects or harm other players, and remain in spectate mode until they leave the game or the game ends.
