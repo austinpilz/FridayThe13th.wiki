@@ -4,12 +4,14 @@
 * `/f13 delete [arenaName]` - Deletes the specified arena
 * `/f13 arena [arenaName]` - Shows information of supplied arena
 * `/f13 end [arenaName]` - Ends current game in supplied arena
-* `/f13 kick [playerName]` - Kicks player from their Friday the 13th game (Coming Soon)
-
+* `/f13 kick [playerName]` - Kicks player from their Friday the 13th game
 
 # User Commands
 * `/f13 play [arenaName]`- Play game in supplied arena
 * `/f13 join [arenaName]` - Play game in supplied arena
 * `/f13 quit` - Quit game or leave waiting room
-* `/f13 leave` - Quit game or leave waiting 
+* `/f13 leave` - Quit game or leave waiting
+* `/f13 spectate [arenaName]` - Spectates the in progress game 
 * `/f13 arenas` - Lists available arenas
+* `/f13 tutorial jason` - Provides text tutorial on how to play as Jason
+* `/f13 tutorial counselor` - Provides text tutorial on how to play as a counselor
