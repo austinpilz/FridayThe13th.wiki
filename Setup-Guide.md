@@ -1,7 +1,7 @@
 # Plugin Setup
-Prior to plugin installation, please refer to the [Dependencies](https://github.com/austinpilz/FridayThe13th/wiki/Dependencies) page and sure both are installed on your server.
+Prior to plugin installation, please refer to the [Dependencies](https://github.com/austinpilz/FridayThe13th/wiki/Dependencies) page and sure both are installed on your server. The required dependencies must be present on your server in order for Friday the 13th to run. Additionally, it's encouraged that you install the optional dependencies as they greatly enhance gameplay.
 
-To install Friday the 14th on your Minecraft server, download the JAR file and place it in your `/Plugins` folder. 
+To install Friday the 13th on your Minecraft server, download the JAR file and place it in your `/Plugins` folder. 
 
 # Arena Setup
 To begin setup of an arena, execute the command `/f13 setup [arenaName]`, replacing [arenaName] with your arena name.
