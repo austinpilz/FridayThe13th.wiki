@@ -1,3 +1,21 @@
+# Mechanics
+## Chat Separation
+During gameplay, F13 isolates chat from non-players and players in the game. Messages sent from outside the game will not reach players in the waiting room, playing, or spectating.
+
+Spectators will receive messages from all living counselors and Jason, but messages they send are only received by other spectators to ensure fairness.
+
+## Proximity Chat
+The counselors and Jason can "hear" one another if they are within a certain distance of one another. Whenever a message is sent by an in-game player, the message will only be received by players close enough to them to "hear" it. If a player sends a message but there are no players close enough to hear it, the message will appear to the sender with "[!]" at the beginning of it, to notify them that it was not received by any additional players.
+
+Counselors can find radios (Nether star) in item chests which allow them to communicate with other radio wielding players, regardless of physical distance. Those with radios are still bound to the rules proximity chat for any players who do not have a radio.
+
+### Spectate Mode
+Once a counselor dies, they will enter spectate mode if there are other counselors still alive. Spectate mode renders the player invisible and unable to interact with their surroundings. While in spectate mode, players are given an emerald that allows them to select a living counselor to teleport to. Players are fee to leave spectating mode and quit the game at any time.
+
+Open spectating mode was introduced in 1.5, which allows anyone to join spectating mode if they were not a player of the game when it began. Players can execute the spectate command or click the in-game sign to become a spectator. These spectators can leave whenever they'd like.
+
+***
+
 # Arena
 ## Important Locations
 * **Arena Boundary** - Selecting the highest and lowest point of an arena to form a cuboid selection of the entire area encompassing the playable arena, the boundary serves as an important reference point for the game. The boundary is used to ensure game fairness in game protections and assists in keeping players within the arena, allowing them to escape only via escape locations.
@@ -7,6 +25,8 @@
 
 ## Spawn Points
 Spawn points are locations at which counselors have a random chance of appearing at the beginning of the game. The number of spawn points dictates the number of players able to play within an arena as there is only one counselor allowed per spawn location. You can add additional spawn points to an arena at any time. 
+
+There can only be 8 counselors and 1 jason per game, but it'd advised that you add plenty of spawn points (>8) to allow for more randomization of spawn point selection. If you add less than 8 spawn points, then the number of spawn points in that arena will dictate the number of counselors able to join the game.
 
 ## Phones
 Taking the form of tripwire hooks, phones allow counselors to bring back a dead counselor as Tommy Jarvis. Tommy experiences no fear, has higher stamina and is equipped with a special weapon. Tommy's mission to the help the other players survive.
@@ -23,7 +43,7 @@ All interactions with special items listed below are reset to their original sta
 
 * **Switches** - Redstone levers act as switches in Friday the 13th. Jason has the ability to break switches in an effort to turn off lights, increasing the fear level of counselors. Counselors can repair broken switches by locating "repair wire" in chests and dedicating a little bit of time for repairs.
 * **Doors** - With the goal of survival in mind, counselors can open and close doors as needed. Jason has the ability to use his axe to break down doors.
-* **Windows [COMING SOON]** - Counselors can "use" windows to jump through them in order to aid a faster escape. Normal window use takes a moment and teleports the player to the other side of the glass. If a counselor is running and attempts to "use" the window, they will be immediately teleported, the window will be broken and damage will be applied. Additionally, Jason can break windows with his axe. Counselors will incur damage for using broken windows.
+* **Windows** - Counselors can "use" windows to jump through them in order to aid a faster escape. Normal window use takes a moment and teleports the player to the other side of the glass. If a counselor is running and attempts to "use" the window, they will be immediately teleported, the window will be broken and damage will be applied. Additionally, Jason can break windows with his axe. Counselors will incur damage for using broken windows.
 
 ## Chests
 There are two distinct types of chests that can (and should) be added to a Friday the 13th map. Chests are regenerated automatically at the beginning of every game and have varying chances of items appearing in them.
@@ -41,6 +61,7 @@ Weapon chests contain a variety of weapons generated
 * **Antiseptic Spray** - Taking the form of a healing potion, the antiseptic spray will regenerate the health of it's user.
 * **Repair Wire** - Taking the form of redstone, repair wire can be used by counselors to repair broken electronics (ex. switches) that will aid in their escape.
 * **Slow Potion** - Taking the form of a splash potion of slowness, counselors can choose to either slow down Jason, or sacrifice another counselor in hopes of escape.
+* **Radios** - Radios allow players to chat with other players who have radios regardless of distance.
 
 ***
 
@@ -55,11 +76,6 @@ Counselors have a variety of statistics that impact their gameplay performance:
 * **Repairs** - Counselors can repair broken items such as levers in order to restore power and electricity. Repairing items takes a small amount of time, and when completed launches a firework into the air above their current location.
 * **Phones** - Counselors can use phones to call Tommy Jarvis to the scene. A dead counselor will be revived and will return the game. See the "Phones" section for more information.
 * **Window Jump** - Counselors can jump through glass window panes to escape Jason.
-
-### Spectate Mode
-Once a counselor dies, they will enter spectate mode if there are other counselors still alive. Spectate mode vanishes a player and grants them flight access. They're unable to interact with objects or harm other players, and remain in spectate mode until they leave the game or the game ends.
-
-When players enter spectate mode, they're given an emerald that allows them to teleport to living counselors at their will.
 
 ***
 
