@@ -11,3 +11,6 @@ You can give the plugin a test drive on the test server **play.pilzbros.com**
 
 ## Issues / Support
 If you encounter any issues with Friday the 13th, please open an issue on [GitHub Issues](https://github.com/austinpilz/FridayThe13th/issues).
+
+## Thank You's
+* Special thank you to [Slees2043](https://github.com/slees2043) for his contribution of the code that allows F13 to change the skins of users during gameplay.
