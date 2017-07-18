@@ -19,7 +19,7 @@ Once your arena has been setup, you'll need to add spawn points. Spawn points ar
 
 To add a spawn point, execute `/f13 add [arenaName] spawn` and then execute `/f13 here` to set your current location as the spawn point. 
 
-The number of spawn points in an arena corresponds to the number of players an arena can handle per game, so continue to add spawn points for the number of players you'd like that arena to support.
+Each game is capped at 9 players, 8 counselors and Jason. It's recommended that you add more than 8 spawn points to allow for greater spawn point randomization for players. If you add less than 8 spawn points, then the number of spawn points will dictate the number of counselors able to join that arena.
 
 # Chests
 There are two types of chests that can be added to a Friday the 13th arena, item chests and weapon chests. The contents of both are randomly regenerated the beginning of every game.
@@ -34,11 +34,12 @@ Phones are tripwire hooks that allow counselors to bring a dead player back to l
 To add a phone for an existing arena, place the tripwire hook and then execute `/f13 add [arenaName] phone`, then place the tripwire hook in your crosshairs and execute `/f13 here`
 
 # Join Signs
-Join signs allow players to click the sign to join the specified arena, and update automatically with game time and other statistics.
+Join signs allow players to click the sign to join the specified arena, and update automatically with game time and other statistics. If a game is in-progress, a player can click the sign to become a spectator.
 
 To add a join sign for an existing arena, make the first line of a sign `[F13]` and put the arena name on the second line. That's it!
 
 # Plugin Configuration
 Optionally, you can modify gameplay time values in the global.yml file in the FridayThe13th folder of your `/plugins` folder. Please note that all times are in seconds.
 
-Friday the 13th supports multiple languages, see the [Multiple Languages Page](https://github.com/austinpilz/FridayThe13th/wiki/Multiple-Languages)
+# Translation
+Friday the 13th offers the ability for you to translate the plugin, see the [Multiple Languages Page](https://github.com/austinpilz/FridayThe13th/wiki/Multiple-Languages)
