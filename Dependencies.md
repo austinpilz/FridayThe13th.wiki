@@ -6,4 +6,5 @@ Friday the 13th will not function without the following plugins running on the s
 * [Scoreboard API](https://www.spigotmc.org/resources/scoreboard-sidebar-api.21042/)
 
 # Optional Dependencies
+* [ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/)
 * [LanguageAPI](http://dev.bukkit.org/bukkit-plugins/languageapi/)
