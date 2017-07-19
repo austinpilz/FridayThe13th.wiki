@@ -62,6 +62,7 @@ Weapon chests contain a variety of weapons generated
 * **Repair Wire** - Taking the form of redstone, repair wire can be used by counselors to repair broken electronics (ex. switches) that will aid in their escape.
 * **Slow Potion** - Taking the form of a splash potion of slowness, counselors can choose to either slow down Jason, or sacrifice another counselor in hopes of escape.
 * **Radios** - Radios allow players to chat with other players who have radios regardless of distance.
+* **Traps** - Traps found in item chests can be placed by counselors in an attempt to trap Jason. Once placed, they will need to be activated by interacting with them.
 
 ***
 
@@ -85,13 +86,14 @@ Counselors have a variety of statistics that impact their gameplay performance:
 * **Stalk** - When activated, this ability vanishes Jason from view and lowers his walking speed slightly, allowing him to discretely stalk his victims. Jason can enter stalk mode by hitting shift while walking. Stalking can be used whenever there is an available level.
 * **Sense** - When activated, this ability highlights all of the players and allows Jason to see them through all terrain and buildings for a limited amount of time. Counselors will only be visible they have a heightened fear level. 
 * **Warp** - When activated, this ability allows Jason to fly for a short amount of time to pursue counselors. The sense ability can be applied before warp in order for Jason to be able to see counselors as he's warping. 
-* **Breaking**  - Using his axe, Jason can break certain items such as doors (which require 3 breaks), windows, and switches.
+* **Breaking**  - Using his axe, Jason can break certain items such as doors (which require 5 breaks), windows, and switches.
 
 ## Jason's Weapons
 At the beginning of every game, Jason is awarded two weapons to assist him in his revenge of the counselors. Jason is unable to drop these weapons as they can only be used by him.
 
 * **Jason's Axe** - This weapon is the most powerful and unbreakable axe in the game, allowing Jason to kill counselors within a few hits.
-* **Knives** - Comprised of Jason's enchanted bow and arrows, Jason can throw "knives" as counselors. 
+* **Knives** - Comprised of Jason's enchanted bow and arrows, Jason can throw "knives" as counselors.
+* **Traps** - Jason starts with traps that can be set to catch counselors. The trap is armed when placed. When a counselor gets caught in the trap, Jason receives a message and a temporary inventory item that will allow him to teleport to the tripped trap. 
 
 ***
 
