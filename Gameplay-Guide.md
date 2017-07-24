@@ -26,7 +26,7 @@ Open spectating mode was introduced in 1.5, which allows anyone to join spectati
 ## Spawn Points
 Spawn points are locations at which counselors have a random chance of appearing at the beginning of the game. The number of spawn points dictates the number of players able to play within an arena as there is only one counselor allowed per spawn location. You can add additional spawn points to an arena at any time. 
 
-There can only be 8 counselors and 1 jason per game, but it'd advised that you add plenty of spawn points (>8) to allow for more randomization of spawn point selection. If you add less than 8 spawn points, then the number of spawn points in that arena will dictate the number of counselors able to join the game.
+There can only be 8 counselors and 1 Jason per game, but it's advised that you add plenty of spawn points (>8) to allow for more randomization of spawn point selection. If you add less than 8 spawn points, then the number of spawn points in that arena will dictate the number of counselors able to join the game.
 
 ## Phones
 Taking the form of tripwire hooks, phones allow counselors to bring back a dead counselor as Tommy Jarvis. Tommy experiences no fear, has higher stamina and is equipped with a special weapon. Tommy's mission to the help the other players survive.
@@ -101,13 +101,10 @@ At the beginning of every game, Jason is awarded two weapons to assist him in hi
 * Countdown Timer - The game time countdown is displayed in the Action Bar at every whole minute, and then specific seconds before the game ends.
 * Counselor Statistics - Counselors have their fear and stamina levels displayed at the top of their screens via Boss Bars.
 * Jason Abilities - Jason's ability levels are displayed at the top of his screen via Boss Bars. When an ability becomes available for the first time, it will let him know in the Action Bar.
+* Game Scoreboard - Game information including the arena, number of alive/dead players and who is Jason is displayed in the right hand side of the screen for every counselor, Jason and spectator.
 * Hints - Throughout the game, various messages will appear in the Action Bar for players as a way to introduce them to game mechanics and give them helpful hints.
 
 # Game Protections
-### Server Resources
-Friday the 13th is a fairly involved game, yet does have a noticeable impact on server performance for games with under 10 players. In order to further protect the server, Friday the 13th uses smart scheduling to ensure that important computational tasks are only performed at the necessary stages of the game. 
-
-### Players
 Friday the 13th ensures fair gameplay by employing the following player protections during every game:
 
 * **Teleport** - Players cannot teleport or be teleported during gameplay.
