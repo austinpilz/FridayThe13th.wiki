@@ -9,7 +9,7 @@ The counselors and Jason can "hear" one another if they are within a certain dis
 
 Counselors can find radios (Nether star) in item chests which allow them to communicate with other radio wielding players, regardless of physical distance. Those with radios are still bound to the rules proximity chat for any players who do not have a radio.
 
-### Spectate Mode
+## Spectate Mode
 Once a counselor dies, they will enter spectate mode if there are other counselors still alive. Spectate mode renders the player invisible and unable to interact with their surroundings. While in spectate mode, players are given an emerald that allows them to select a living counselor to teleport to. Players are fee to leave spectating mode and quit the game at any time.
 
 Open spectating mode was introduced in 1.5, which allows anyone to join spectating mode if they were not a player of the game when it began. Players can execute the spectate command or click the in-game sign to become a spectator. These spectators can leave whenever they'd like.
