@@ -1,10 +1,16 @@
 # Admin Commands
-* `/f13 setup [arenaName]` - Begins setup process for the specified arena
-* `/f13 add [arenaName] spawn` - Begins setup process for a spawn point of the specified arena
-* `/f13 delete [arenaName]` - Deletes the specified arena
-* `/f13 arena [arenaName]` - Shows information of supplied arena
-* `/f13 end [arenaName]` - Ends current game in supplied arena
-* `/f13 kick [playerName]` - Kicks player from their Friday the 13th game
+| Command        | Description  |
+| ------------- | -------------|
+| /f13 setup [arenaName]|Begins setup process for the specified arena.|
+| /f13 add [arenaName] spawn|Begins setup process for a spawn point of the specified arena.|
+| /f13 delete [arenaName]|Deletes the specified arena.|
+| /f13 arena [arenaName]|Shows information of supplied arena.|
+| /f13 end [arenaName]|Ends current game in supplied arena.|
+| /f13 kick [playerName]|Kicks player from their Friday the 13th game.|
+| /f13 set [arenaName] (tpc) [value]|Sets arena value.|
+
+## Examples
+* `/f13 set Packanak tpc 1.8` - Sets the minutes per counselor to 1.8 in the arena Packanak.
 
 # User Commands
 * `/f13 play [arenaName]`- Play game in supplied arena
