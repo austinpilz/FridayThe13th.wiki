@@ -1,21 +1,3 @@
-# Mechanics
-## Chat Separation
-During gameplay, F13 isolates chat from non-players and players in the game. Messages sent from outside the game will not reach players in the waiting room, playing, or spectating.
-
-Spectators will receive messages from all living counselors and Jason, but messages they send are only received by other spectators to ensure fairness.
-
-## Proximity Chat
-The counselors and Jason can "hear" one another if they are within a certain distance of one another. Whenever a message is sent by an in-game player, the message will only be received by players close enough to them to "hear" it. If a player sends a message but there are no players close enough to hear it, the message will appear to the sender with "[!]" at the beginning of it, to notify them that it was not received by any additional players.
-
-Counselors can find radios (Nether star) in item chests which allow them to communicate with other radio wielding players, regardless of physical distance. Those with radios are still bound to the rules proximity chat for any players who do not have a radio.
-
-## Spectate Mode
-Once a counselor dies, they will enter spectate mode if there are other counselors still alive. Spectate mode renders the player invisible and unable to interact with their surroundings. While in spectate mode, players are given an emerald that allows them to select a living counselor to teleport to. Players are fee to leave spectating mode and quit the game at any time.
-
-Open spectating mode was introduced in 1.5, which allows anyone to join spectating mode if they were not a player of the game when it began. Players can execute the spectate command or click the in-game sign to become a spectator. These spectators can leave whenever they'd like.
-
-***
-
 # Arena
 ## Important Locations
 * **Arena Boundary** - Selecting the highest and lowest point of an arena to form a cuboid selection of the entire area encompassing the playable arena, the boundary serves as an important reference point for the game. The boundary is used to ensure game fairness in game protections and assists in keeping players within the arena, allowing them to escape only via escape locations.
@@ -103,6 +85,69 @@ At the beginning of every game, Jason is awarded two weapons to assist him in hi
 * Jason Abilities - Jason's ability levels are displayed at the top of his screen via Boss Bars. When an ability becomes available for the first time, it will let him know in the Action Bar.
 * Game Scoreboard - Game information including the arena, number of alive/dead players and who is Jason is displayed in the right hand side of the screen for every counselor, Jason and spectator.
 * Hints - Throughout the game, various messages will appear in the Action Bar for players as a way to introduce them to game mechanics and give them helpful hints.
+
+***
+
+# Mechanics
+## Chat Separation
+During gameplay, F13 isolates chat from non-players and players in the game. Messages sent from outside the game will not reach players in the waiting room, playing, or spectating.
+
+Spectators will receive messages from all living counselors and Jason, but messages they send are only received by other spectators to ensure fairness.
+
+## Proximity Chat
+The counselors and Jason can "hear" one another if they are within a certain distance of one another. Whenever a message is sent by an in-game player, the message will only be received by players close enough to them to "hear" it. If a player sends a message but there are no players close enough to hear it, the message will appear to the sender with "[!]" at the beginning of it, to notify them that it was not received by any additional players.
+
+Counselors can find radios (Nether star) in item chests which allow them to communicate with other radio wielding players, regardless of physical distance. Those with radios are still bound to the rules proximity chat for any players who do not have a radio.
+
+## Spectate Mode
+Once a counselor dies, they will enter spectate mode if there are other counselors still alive. Spectate mode renders the player invisible and unable to interact with their surroundings. While in spectate mode, players are given an emerald that allows them to select a living counselor to teleport to. Players are fee to leave spectating mode and quit the game at any time.
+
+Open spectating mode was introduced in 1.5, which allows anyone to join spectating mode if they were not a player of the game when it began. Players can execute the spectate command or click the in-game sign to become a spectator. These spectators can leave whenever they'd like.
+
+## Experience Points (XP)
+Players gain experience through performing in-game actions. At the conclusion of every game, XP is calculated for counselors and Jason. If a player leaves a game before all counselors are killed or time runs out, XP from that game is discarded. 
+
+|Player|Description|Limitations|Amount|
+| ------------- | ------------- | ------------- | ------------- |
+|Counselor|Broken Switch Repair||+100|
+|Counselor|Called Tommy Jarvis|1 time|+100|
+|Counselor|Fortification|1 time|+25|
+|Counselor|Trap Activated||+50|
+|Counselor|Sprinting Window Jump|1 time|+50|
+|Counselor|Jason Stuns||+50|
+|Counselor|Betrayal||-1000|
+|Jason|Counselor Kill||+100|
+|Jason|Window Break||+10|
+|Jason|Door Break||+30|
+|Jason|Switch Break||+50|
+|Jason|Trap Ensnarement||+75|
+|Jason|Time Left (per minute)||+50|
+
+## Levels
+|Level|XP Range|
+| ------------- | ------------- |
+|1|0-500|
+|2|501-7500|
+|3|7501-15500|
+|4|15501 / 24500|
+|5|24501 / 34500|
+|6|34501 / 45500|
+|7|45501 / 57500|
+|8|57501 / 70500|
+|9|70501 / 84500|
+|10|84501 / 99500|
+|11|99501 / 115500|
+|12|115501 / 132500|
+|13|132501 / 150500|
+|14|150501 / 169500|
+|15|169501 / 189500|
+|16|189501 / 210500|
+|17|210501 / 232500|
+|18|232501 / 255500|
+|19|255501 / 279500|
+|20|279501 / 304500|
+
+***
 
 # Game Protections
 Friday the 13th ensures fair gameplay by employing the following player protections during every game:
