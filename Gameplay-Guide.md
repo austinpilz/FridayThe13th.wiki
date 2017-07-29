@@ -109,6 +109,7 @@ Players gain experience through performing in-game actions. At the conclusion of
 
 |Player|Description|Limitations|Amount|
 | ------------- | ------------- | ------------- | ------------- |
+|Counselor|Completed Game||+100|
 |Counselor|Broken Switch Repair||+100|
 |Counselor|Called Tommy Jarvis|1 time|+100|
 |Counselor|Fortification|1 time|+25|
