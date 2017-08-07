@@ -8,7 +8,8 @@
 | /f13 arenas|Lists available arenas.|
 | /f13 end [arenaName]|Ends current game in supplied arena.|
 | /f13 kick [playerName]|Kicks player from their Friday the 13th game.|
-| /f13 set [arenaName] (tpc) [value]|Sets arena value.|
+| /f13 set [arenaName] tpc [value]|Sets number of minutes per counselor in the arena.|
+| /f13 set [arenaName] wait [value]|Sets number of seconds in the waiting room once the minimum number of players have joined.|
 
 ## Examples
 * `/f13 set Packanak tpc 1.8` - Sets the minutes per counselor to 1.8 in the arena Packanak.
