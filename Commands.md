@@ -21,6 +21,7 @@
 | /f13 join [arenaName]|Play game in supplied arena.|
 | /f13 quit|Quit game or leave waiting room.|
 | /f13 leave|Quit game or leave waiting room.|
+| /f13 stats [playerName]|Displays the stats for the supplied player.|
 | /f13 spectate [arenaName]|Spectates the in progress game.|
 | /f13 tutorial jason|Provides text tutorial on how to play as Jason.|
 | /f13 tutorial counselor|Provides text tutorial on how to play as a counselor.|
