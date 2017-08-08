@@ -116,6 +116,7 @@ Players gain experience through performing in-game actions. At the conclusion of
 |Counselor|Trap Activated||+50|
 |Counselor|Sprinting Window Jump|1 time|+50|
 |Counselor|Jason Stuns||+50|
+|Counselor|Jason Kill||+1000|
 |Counselor|Betrayal||-1000|
 |Jason|Counselor Kill||+100|
 |Jason|Window Break||+10|
