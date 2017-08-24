@@ -104,51 +104,6 @@ Once a counselor dies, they will enter spectate mode if there are other counselo
 
 Open spectating mode was introduced in 1.5, which allows anyone to join spectating mode if they were not a player of the game when it began. Players can execute the spectate command or click the in-game sign to become a spectator. These spectators can leave whenever they'd like.
 
-## Experience Points (XP)
-Players gain experience through performing in-game actions. At the conclusion of every game, XP is calculated for counselors and Jason. If a player leaves a game before all counselors are killed or time runs out, XP from that game is discarded. 
-
-|Player|Description|Limitations|Amount|
-| ------------- | ------------- | ------------- | ------------- |
-|Counselor|Completed Game||+100|
-|Counselor|Broken Switch Repair||+100|
-|Counselor|Called Tommy Jarvis|1 time|+100|
-|Counselor|Fortification|1 time|+25|
-|Counselor|Trap Activated||+50|
-|Counselor|Sprinting Window Jump|1 time|+50|
-|Counselor|Jason Stuns||+50|
-|Counselor|Jason Kill||+1000|
-|Counselor|Betrayal||-1000|
-|Jason|Counselor Kill||+100|
-|Jason|Window Break||+10|
-|Jason|Door Break||+30|
-|Jason|Switch Break||+50|
-|Jason|Trap Ensnarement||+75|
-|Jason|Time Left (per minute)||+50|
-
-## Levels
-|Level|XP Range|
-| ------------- | ------------- |
-|1|0-500|
-|2|501-7500|
-|3|7501-15500|
-|4|15501-24500|
-|5|24501-34500|
-|6|34501-45500|
-|7|45501-57500|
-|8|5750-70500|
-|9|70501-84500|
-|10|84501-99500|
-|11|99501-115500|
-|12|115501-132500|
-|13|132501-150500|
-|14|150501-169500|
-|15|169501-189500|
-|16|189501-210500|
-|17|210501-232500|
-|18|232501-255500|
-|19|255501-279500|
-|20|279501-304500|
-
 ***
 
 # Game Protections
