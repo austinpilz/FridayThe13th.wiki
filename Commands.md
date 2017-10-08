@@ -18,6 +18,7 @@
 | Command        | Description  |
 | ------------- | -------------|
 | /f13 play [arenaName]|Play game in supplied arena.|
+| /f13 join |Auto-Join an available game.|
 | /f13 join [arenaName]|Play game in supplied arena.|
 | /f13 quit|Quit game or leave waiting room.|
 | /f13 leave|Quit game or leave waiting room.|
