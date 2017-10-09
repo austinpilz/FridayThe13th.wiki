@@ -29,8 +29,10 @@ Counselor and Jason profiles enable players to select different counselors or in
 |Part III|Level 5|5|2|2|2|
 |Part IV|Level 7|4|2|3|2|
 |Part V|Level 9|4|3|3|3|
-|Part VI|Level 13|3|3|3|3|
-|Part VII|Level 16|3|4|4|3|
-|Part VIII|Level 18|2|4|4|4|
-|Part IX|Level 20|1|5|5|5|
+|Part VI|Level 11|3|3|3|3|
+|Part VII|Level 13|3|4|4|3|
+|Part VIII|Level 15|2|4|4|4|
+|Part IX|Level 17|1|5|5|5|
+|Jason X|Level 18|2|3|5|5|
 |Retro|Level 20|3|3|3|3|
+|Pamela Voorhees|Level 20|2|5|5|1|
