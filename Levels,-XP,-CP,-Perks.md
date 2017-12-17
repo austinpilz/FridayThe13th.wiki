@@ -49,10 +49,11 @@ Players gain experience through performing in-game actions. At the conclusion of
 Customization Points are awarded a flat rate per completed game to both counselors and Jason. These points allow players to purchase in-game perks from the waiting room perk menu.
 
 ## Perks
-|Type|Name|Description|Cost|
-| ------------- | ------------- | ------------- | ------------- |
-|Counselor|Dramamine|Gives the holder a random chance of not receiving nausea effect when out of stamina|10,000cp|
-|Counselor|First Aid|Start every counselor game with an antiseptic spray|5,000cp|
-|Counselor|Sat Phone|Start every counselor game with a radio for long-range communication|20,000cp|
-|Jason|Part 2 Pickaxe|Requires Part2 Jason to be selected - wields Jason with a iron pickaxe instead of an axe|10,000cp|
-|Jason|Axe Throw|When killing a counselor, the last hit throws Jason's axe spinning through the air to|15,000cp|
+|Type|Name|Description|Cost|Internal Name|
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+|Counselor|Dramamine|Gives the holder a random chance of not receiving nausea effect when out of stamina|10,000cp|C-Dramamine|
+|Counselor|First Aid|Start every counselor game with an antiseptic spray|5,000cp|C-FirstAid|
+|Counselor|Sat Phone|Start every counselor game with a radio for long-range communication|20,000cp|C-SatPhone|
+|Counselor|Ah, Darkness|Counselor can turn off power switches|5,000cp|C-AhDarkness|
+|Jason|Part 2 Pickaxe|Requires Part2 Jason to be selected - wields Jason with a iron pickaxe instead of an axe|10,000cp|J-Part2PickAxe|
+|Jason|Axe Throw|When killing a counselor, the last hit throws Jason's axe spinning through the air to|15,000cp|J-AxeThrow|
