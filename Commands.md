@@ -2,7 +2,7 @@
 | Command        | Description  |
 | ------------- | -------------|
 | /f13 setup [arenaName]|Begins setup process for the specified arena.|
-| /f13 add [arenaName] (spawn/chest:item/chest:weapon/phone)|Begins setup process for a spawn point of the specified arena.|
+| /f13 add [arenaName] (spawn/chest:item/chest:weapon/escape:land/escape:water/phone)|Begins setup process for a spawn point of the specified arena.|
 | /f13 delete [arenaName]|Deletes the specified arena.|
 | /f13 arena [arenaName]|Shows information of supplied arena.|
 | /f13 arenas|Lists available arenas.|
