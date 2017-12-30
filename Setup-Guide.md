@@ -21,6 +21,9 @@ To add a spawn point, execute `/f13 add [arenaName] spawn` and then execute `/f1
 
 Each game is capped at 9 players, 8 counselors and Jason. It's recommended that you add more than 8 spawn points to allow for greater spawn point randomization for players. If you add less than 8 spawn points, then the number of spawn points will dictate the number of counselors able to join that arena.
 
+# Escape Points
+Escape points are where players can escape the arena on foot or by vehicle, depending on their type, as well as if the police have arrived on the scene.
+
 # Chests
 There are two types of chests that can be added to a Friday the 13th arena, item chests and weapon chests. The contents of both are randomly regenerated the beginning of every game.
 
