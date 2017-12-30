@@ -32,6 +32,7 @@ Players gain experience through performing in-game actions. At the conclusion of
 |Counselor|Completed Game||+100|
 |Counselor|Broken Switch Repair||+100|
 |Counselor|Called Tommy Jarvis|1 time|+100|
+|Counselor|Called Police|1 time|+150|
 |Counselor|Fortification|1 time|+25|
 |Counselor|Trap Activated||+50|
 |Counselor|Sprinting Window Jump|1 time|+50|
