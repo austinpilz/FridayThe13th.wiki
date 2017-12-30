@@ -15,3 +15,4 @@ If you encounter any issues with Friday the 13th, please open an issue on [GitHu
 ## Thank You's
 * Special thank you to [Slees2043](https://github.com/slees2043) for his contribution of the code that allows F13 to change the skins of users during gameplay.
 * Jordan Wood (jordanwood5432@icloud.com) for the contribution of some of his Jason skins. You did Jason proud!
+* "Brian" (brianvang2001@gmail.com) for the building skills on the "Stranded" map, it turned out incredible.
