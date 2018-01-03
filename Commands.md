@@ -2,7 +2,7 @@
 | Command        | Description  |
 | ------------- | -------------|
 | /f13 setup [arenaName]|Begins setup process for the specified arena.|
-| /f13 add [arenaName] (spawn/chest:item/chest:weapon/escape:land/escape:water/phone)|Begins setup process for a spawn point of the specified arena.|
+| /f13 add [arenaName] (spawn/chest:item/chest:weapon/escape:land/escape:water/phone/vehicle:car/vehicle:boat)|Begins setup process for object of the specified arena.|
 | /f13 delete [arenaName]|Deletes the specified arena.|
 | /f13 arena [arenaName]|Shows information of supplied arena.|
 | /f13 arenas|Lists available arenas.|
@@ -19,12 +19,12 @@
 # User Commands
 | Command        | Description  |
 | ------------- | -------------|
+| /f13 play |Auto-Join an available game, or select a random empty arena.|
 | /f13 play [arenaName]|Play game in supplied arena.|
-| /f13 join |Auto-Join an available game.|
+| /f13 join |Auto-Join an available game, or select a random empty arena.|
 | /f13 join [arenaName]|Play game in supplied arena.|
-| /f13 quit|Quit game or leave waiting room.|
-| /f13 leave|Quit game or leave waiting room.|
+| /f13 quit|Quit game or leave game.|
+| /f13 leave|Quit game or leave game.|
 | /f13 stats [playerName]|Displays the stats for the supplied player.|
-| /f13 spectate [arenaName]|Spectates the in progress game.|
 | /f13 tutorial jason|Provides text tutorial on how to play as Jason.|
 | /f13 tutorial counselor|Provides text tutorial on how to play as a counselor.|
