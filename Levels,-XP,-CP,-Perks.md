@@ -39,11 +39,13 @@ Players gain experience through performing in-game actions. At the conclusion of
 |Counselor|Jason Stuns||+50|
 |Counselor|Jason Kill||+1000|
 |Counselor|Betrayal||-1000|
+|Counselor|Escape|1 time|+250|
 |Jason|Counselor Kill||+100|
 |Jason|Window Break||+10|
 |Jason|Door Break||+30|
 |Jason|Switch Break||+50|
 |Jason|Trap Ensnarement||+75|
+|Jason|No counselor's escaped||+500|
 |Jason|Time Left (per minute)||+50|
 
 ## Customization Points (CP)
@@ -52,7 +54,7 @@ Customization Points are awarded a flat rate per completed game to both counselo
 ## Perks
 |Type|Name|Description|Cost|Internal Name|
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-|Counselor|Dramamine|Gives the holder a random chance of not receiving nausea effect when out of stamina|10,000cp|C-Dramamine|
+|Counselor|Dramamine|Removes the nausea effect when out of stamina|10,000cp|C-Dramamine|
 |Counselor|First Aid|Start every counselor game with an antiseptic spray|5,000cp|C-FirstAid|
 |Counselor|Sat Phone|Start every counselor game with a radio for long-range communication|20,000cp|C-SatPhone|
 |Counselor|Ah, Darkness|Counselor can turn off power switches|5,000cp|C-AhDarkness|
