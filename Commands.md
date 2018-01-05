@@ -11,6 +11,7 @@
 | /f13 set [arenaName] tpc [value]|Sets number of minutes per counselor in the arena.|
 | /f13 set [arenaName] wait [value]|Sets number of seconds in the waiting room once the minimum number of players have joined.|
 | /f13 memory|View the number of items currently stored in F13 memory.|
+| /f13 cancel|Cancel an active setup session.|
 
 
 ## Examples
